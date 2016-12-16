@@ -24,10 +24,11 @@ The project uses a strict set of linting rules that may also choke on some forma
 
 To install:
 
-1. Go to Preferences > Editor > Code Style > JavaScript
+1. Go to Preferences > Editor > Code Style > JavaScript.
 2. Click Manage next to Scheme.
-3. Choose Import and select Standard.xml
-4. Ensure that Standard is chosen as scheme.
+3. Choose Import, then IntelliJ IDEA code style XML, and select Standard.xml.
+4. Press OK in the next dialog.
+5. Ensure that Standard is chosen as scheme.
 
 The editor will give a code hint anywhere where semicolons are omitted. To fix this, click on the marking and press Alt+Enter, then disable the inspection from the meny that is displayed.
 
