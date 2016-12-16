@@ -88,5 +88,5 @@ Since the unit tests are written with import syntax not available in node.js, tr
 3. Press the + sign and choose Mocha.
 4. In the settings for the Mocha config, change the lines according to the following screenshot: 
 
-![Mocha screenshot](files/mocha_screenshot.png "IntelliJ settings for Mocha JS")
+![Mocha screenshot](http://i.imgur.com/RTxzF9k.png "IntelliJ settings for Mocha JS")
 5. The configuration can be run via Run -> Debug.
