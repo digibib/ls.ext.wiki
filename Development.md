@@ -46,7 +46,7 @@ By default, IntelliJ will not use the correct language standard for Patron Clien
 
 #Patron Client non-Docker development
 
-Patron Client can de developed without any local dependencies, but it is not efficient.
+Patron Client can de developed without any local dependencies, but it is not efficient:
 
 1. Restarting node with changes requires running ```make rebuild_patron_client```.
 2. File watching (required for Hot Module Reloading (HMR)) has proven problematic for mounted volumes.
