@@ -40,8 +40,9 @@ To install:
 
 The editor will give a code hint anywhere where semicolons are omitted. To fix this, click on the marking and press Alt+Enter, then disable the inspection from the meny that is displayed.
 
-By default, IntelliJ will not use the correct language standard for Patron Client. The easiest way to switch is to open any .js file in e.g. redef/patron-client/src/components, then press to switch to JSX Harmony when the editor asks.
-
+By default, IntelliJ will not use the correct language standard for Patron Client. To change this:
+1. Go to Preferences > Languages & Frameworks > JavaScript.
+2. Switch JavaScript language version to React JSX.
 
 #Patron Client non-Docker development
 
