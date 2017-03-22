@@ -5,6 +5,7 @@
 2. Update architecture overview
 2. Documentation for ontology 
 2. Document REST interactions
+2. Swagger
 2. Development documentation for Catalinker 
 2. Development documentation for Services 
 2. Development documentation for Patron-client 
