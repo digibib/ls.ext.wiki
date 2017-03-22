@@ -10,3 +10,4 @@
 2. Development documentation for Services 
 2. Development documentation for Patron-client 
 2. Documentation for LDPATCH+JSON format 
+2. Documentation of Deploy process
