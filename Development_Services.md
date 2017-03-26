@@ -67,3 +67,4 @@ Click **Run > Edit configurations**, in the dialogue, click **+** in the top-lef
 In the **Settings** section, add Host: localhost and Port: 8005.
 
 ![image](files/set_up_remote_debugging.png "Set up remote debugging")
+
