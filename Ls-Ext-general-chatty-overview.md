@@ -1,19 +1,19 @@
-#LS.Ext, general, chatty overview
+# LS.Ext, general, chatty overview
 
-##What we have done
+## What we have done
 
 Project to build the new library system for Oslo public library based on open-source and linked data. 
 
 The project is very much focussed on getting Oslo public library's new library system up-and-running, and not at all on creating open-source tools for libraries.
 
-##Where we are
+## Where we are
 
 Live since mid-October, final hand-over in February. At the end of February, the project officially ends and the continuation of the development will be continued in-house. The phase two project focusses on other areas of library services (room booking, displays, media production and so on).
 
-##How we did it
+## How we did it
 Iterative, feature-driven development. Lots of tests, lots of modular, microservice architecture. And Koha.
 
-###System architecture
+### System architecture
 
 ![image](files/Architecture_overview.png "Architecture overview LS.ext")
 
@@ -21,7 +21,7 @@ The general architecture is microservice-oriented and container-based. We contai
 
 This is a very simple set-up that works well enough for production, testing and development. In development and testing we use slightly different set-ups and a number of tools that are not used in production.
 
-####Service layer
+#### Service layer
 
 We have something resembling an enterprise service bus, a but this is not quite the case as the service layer is distributed between containers, however, the service is master for metadata, the search index and co-ordinates metadata with Koha. Data is stored as linked data.
 
@@ -29,7 +29,7 @@ The service layer is a Java 8 web application run in Jetty; interaction with the
 
 The service layer mediates between various data sources and facilitates master data/slave data relationships. As such the service layer also controls indexing and interaction with Koha (at time of writing, we are moving all interaction with Koha to the service layer).
 
-####Koha
+#### Koha
 
 Koha is master for holdings, patrons and circulation. 
 
@@ -46,7 +46,7 @@ We have extended Koha in numerous ways in collaboration with the Koha community 
 
 The APIs added to Koha provide access to circulation and patron data for use in the patron client module; other APIs have been added to replace Koha's aging SVC interface so we can read/write data from the service layer.
 
-####Patron client
+#### Patron client
 
 The patron client is a React/Redux node application that is used to provide user interfaces for end-user tasks like:
 
@@ -63,7 +63,7 @@ Due to the fact that the patron client is the Javascript application that we dev
 
 This module interacts extensively with the services layer and the Koha APIs; the former providing search and data and the latter providing circulation, patron and holdings data.
 
-####Catalinker
+#### Catalinker
 
 Catalinker is a complex configuration-driven, Ractive/node application that reads and writes data to the services layer. 
 
@@ -73,39 +73,39 @@ The application also interacts with indexes, which provide access to the many re
 
 There are several workflows in the application that are used for different media.  The core ontology is used to define the catalinker application and it is from this that the configurations for the elements in the workflows are derived.
 
-####MySQL
+#### MySQL
 
 Koha uses a MySQL instance to store its data; data is persisted to disk.
 
-####Triplestore
+#### Triplestore
 
 We use a Jena Fuseki triplestore to store linked data; data is persisted to disk.
 
-####Elasticsearch
+#### Elasticsearch
 
 We use an Elasticsearch instance as our index; data is persisted to disk.
 
-####Zebra
+#### Zebra
 
 Koha uses a Zebra index; data is persisted to disk.
 
-####Z39.50 proxy
+#### Z39.50 proxy
 
 The services layer communicates with Z39.50 endpoints via a simple ZOOM-based Z39.50 proxy.
 
-####SMTP
+#### SMTP
 
 Koha communicates with mailservers via an SMTP proxy.
 
-####SIP2
+#### SIP2
 
 Koha communicates with SIP2 compatible equipment via a SIP2 proxy.
 
-####RFIDHub
+#### RFIDHub
 
 Some RFID transactions are routed via an RFIDHub.
 
-###The ontology
+### The ontology
 
 We have a very simple, flat ontology that provides all of the terminology we use in our application. It is here that the definition of our domain of knowledge is defined and as such it provides the domain specification of our application.
 
@@ -123,7 +123,7 @@ The ontology also defines other classes that we need in bibliographic descriptio
 
 The literal properties allow for atomic data values and these are used again to populate MARC in Koha. There is one literal property that is populated from Koha — every time a Publication instance is created, a MARC record is simultaneously created in Koha and the ID of that record is provided as a literal in the linked data. It is this literal that makes it possible to link two worlds: the open world of bibliographic description and the closed world of circulation.
 
-###Using the right technology for the right job
+### Using the right technology for the right job
 
 It is important to distinguish between wanting to do something because it is possible and doing it because it works. There seems to be a weak distinction between works and doesn't-really-work-acceptably in a lot of semantic web activity.
 
@@ -135,7 +135,7 @@ All of these different tools are used in our ecosystem, and there is no issue be
 
 And the system performs well, which is — let's face it — the biggest issue in most linked data applications.
 
-###Performant linked data
+### Performant linked data
 
 In order for linked data to perform well, a number of things have to be taken into consideration — these include:
 
