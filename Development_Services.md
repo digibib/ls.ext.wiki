@@ -1,8 +1,8 @@
-#Setting up development in services
+# Setting up development in services
 
 Services is a Java project with a Gradle build environment.
 
-##Pre-requisites
+## Pre-requisites
 The following requirements must be met to develop Services:
 
 - ```127.0.0.1       localhost xkoha catalinker patron_client fuseki services``` added to ```/etc/hosts```
@@ -17,7 +17,7 @@ Yes, you can use vim, emacs, whatever, but then you know what you're doing and t
 
 Here, we'll cover setting up IntelliJ IDEA.
 
-##Getting the source
+## Getting the source
 
 If you haven't already, clone the source with:
 
@@ -33,7 +33,7 @@ Since we're using Gradle wrapper, you should be able to install Gradle simply by
 
 This will also build the project.
 
-##Importing the project into IntelliJ
+## Importing the project into IntelliJ
 
 In IntelliJ, if you have a project open, select **File > New > Project from existing sources**. If you have no project open, click **Import project** on the welcome splash screen.
 
@@ -56,11 +56,11 @@ This imports the project. Before we do anything else, check **File > Project str
 
 ![image](files/view_project_structure.png "Check project structure")
 
-##Running build tasks
+## Running build tasks
 
 Build tasks can be run from the command line or in IntelliJ directly via the **Gradle project** tab on the right-hand side of the IntelliJ desktop.
 
-##Setting up remote debugging
+## Setting up remote debugging
 
 Click **Run > Edit configurations**, in the dialogue, click **+** in the top-left corner and select *Remote*. 
 
