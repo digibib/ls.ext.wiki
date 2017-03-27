@@ -5,7 +5,7 @@ Services is a Java project with a Gradle build environment.
 ## Pre-requisites
 The following requirements must be met to develop Services:
 
-- ```127.0.0.1       localhost xkoha catalinker patron_client fuseki services``` added to ```/etc/hosts```
+- ```127.0.0.1       localhost xkoha catalinker patron_client fuseki services``` added to ```/etc/hosts``` *WHY?*
 - [Git](https://git-scm.com/)
 - [Gradle](https://gradle.org) (For installation, see below)
 - JDK 8 (One of [Oracle JDK8](http://www.oracle.com/technetwork/pt/java/javase/downloads/index.html) | [OpenJDK](http://openjdk.java.net/projects/jdk8/))
