@@ -1,22 +1,22 @@
-#Basic set-up
+# Basic set-up
 
-##Tools
+## Tools
 
 - [git up (pyGitUp)](https://github.com/msiemens/PyGitUp)
 - [git flow (avh-edition)](https://github.com/petervanderdoes/gitflow-avh)
 
-##Requirements
+## Requirements
 - Docker
 - Docker-compose (Mac, use homebrew)
 - Git
 
-##Steps
+## Steps
 
 - clone [ls.ext](https://github.com/digibib/ls.ext)
 - Run ```make docker_compose_up```
 - Run ```make test_one```
 
-##Setting up Koha
+## Setting up Koha
 
 In order for Koha to work for development, we have to fix the way sessions are managed.
 
@@ -26,8 +26,8 @@ Click More > Administration.
 
 In the "Global system preferences" search box, search for ```sessionstorage```, and choose ```Temporary files```, then click ```Save…```.
 
-#Patron Client development
-##Setting up IntelliJ
+# Patron Client development
+## Setting up IntelliJ
 The project uses a strict set of linting rules that may also choke on some formatting. To ensure a common style, formatting should be performed based on a [standard config](files/Standard.xml).
 
 To install:
@@ -44,20 +44,20 @@ By default, IntelliJ will not use the correct language standard for Patron Clien
 1. Go to Preferences > Languages & Frameworks > JavaScript.
 2. Switch JavaScript language version to React JSX.
 
-#Patron Client non-Docker development
+# Patron Client non-Docker development
 
 Patron Client can de developed without any local dependencies, but it is not efficient:
 
 1. Restarting node with changes requires running ```make rebuild_patron_client```.
 2. File watching (required for Hot Module Reloading (HMR)) has proven problematic for mounted volumes.
 
-##Requirements
+## Requirements
 
 - node.js
 - compass (Ruby gem)
 
-##Instructions
-###Essential npm scripts
+## Instructions
+### Essential npm scripts
 
 - ```verify```: Run tests and linting.
 - ```lint```: Run linting.
@@ -70,7 +70,7 @@ Patron Client can de developed without any local dependencies, but it is not eff
 - ```prodbuild```: Build Patron Client for production
 - ```production```: Run Patron Client in production mode. Must have been built for production previously.
 
-###Getting started with development outside Docker
+### Getting started with development outside Docker
 1. Be ready for ls.ext development.
 2. Install node.js.
 3. Install compass. Ruby is required.
@@ -79,7 +79,7 @@ Patron Client can de developed without any local dependencies, but it is not eff
 6. Ensure that the machine's host file has the hosts properly set. Add this line to /etc/hosts or /private/etc/hosts depending on OS: ```127.0.0.1 services xkoha koha elasticsearch patron_client koha_mysql```.
 7. You are now ready to run the npm scripts. ```npm run dev``` is usually a good start.
 
-###Debugging unit tests
+### Debugging unit tests
 
 Since the unit tests are written with import syntax not available in node.js, transpiling is required. IntelliJ is then set to run the tests from the transpiled (ES5) code, but thanks to source maps any breakpoint in the original code will hit.
 
