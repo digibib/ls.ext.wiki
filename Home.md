@@ -14,6 +14,6 @@ Welcome to the ls.ext wiki!
 *  [[Quickstart|Quickstart]]
 *  [[Patron-client|Development Patron-client]]
 *  [[Catalinker|Development Catalinker]]
-*  [[Services|Development Services]]
+*  [[Development Services|Services]]
 
 ## Contribution
