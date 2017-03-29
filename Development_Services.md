@@ -64,7 +64,7 @@ Build tasks can be run from the command line or in IntelliJ directly via the **G
 
 Click **Run > Edit configurations**, in the dialogue, click **+** in the top-left corner and select *Remote*. 
 
-In the **Settings** section, add Host: localhost and Port: 8005.
+In the **Settings** section, add Host: localhost and Port: 5070. (The port is defined in the dockerfile for services.)
 
 ![image](files/set_up_remote_debugging.png "Set up remote debugging")
 
