@@ -12,11 +12,9 @@ For a simple local, development installation:
  - [docker-compose](https://docs.docker.com/compose/install/)
  - [make](https://www.gnu.org/software/make/)   
 2. Clone the **ls.ext** repository ```git-clone https://github.com/digibib/ls.ext.git```
-2. Set environment variables
- - Add the following line to .bash_profile ```export LSDEVMODE=dev```
- - Close and re-open terminal to make the previous step take effect(?)
- - Add the following line to /etc/hosts: ```127.0.0.1       localhost xkoha catalinker patron_client fuseki services``` 
+2. Set environment variables *TODO WHICH?*
+ - Add the following line to /etc/hosts: ```127.0.0.1       localhost xkoha catalinker patron_client fuseki services``` *TODO WHY?*
 2. Enter the ls.ext directory and make the project: ```cd ls.ext && make```
-3. When the make command has executed you have built the project and can run the environment with ```make docker_compose_up```
+3. When the make command has executed you have built the project and all containers should be up and running.
 4. To check the platform integrity, run tests with ```make test```
 
