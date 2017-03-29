@@ -59,7 +59,7 @@ Some inputs are nested, and therefore has both their own predicate linked to by 
 Configures input search fields to be displayed on the authority maintenance tab of the menu page. For each editable authority resource type, one can configure search parameters in terms of which elasticsearch index type to use, and if present, a `widgetOptions` structure describing how the resource should ne handlet, that is, which form or which template to be used. Simple resource types, such as _Person_ or _Place, may be edited by the popup input forms most suited (from `inputForms` above), while the more complex, such as _Work_ and _Publication_ should be opened with the workflow template.
 
 #### `search`
-Configures 
+Configures the elasticsearch search routes for each resource type along with which indexed document's fields to query for and which fields to show in result list.
     
 ### State model
 ### Partials
