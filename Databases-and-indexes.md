@@ -2,5 +2,5 @@ Brief description of the core database components, which other components are ma
 
 Same for the dynamic indexes or temporary sessions/caches, except they are not that critical.
 
-(or split up in 2 pages, one for data and one for indexes)
+(or split up in 2 pages, one for critical data and one for dynamic data and indexes)
 
