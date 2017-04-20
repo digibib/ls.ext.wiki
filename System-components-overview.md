@@ -4,7 +4,7 @@
 
 Project to build the new library system for Oslo public library based on open-source and linked data. 
 
-The project is very much focussed on getting Oslo public library's new library system up-and-running, and not at all on creating open-source tools for libraries.
+The project is very much focussed on getting Oslo public library's new library system up-and-running, as well as helping creating open-source tools for libraries.
 
 ## Where we are
 
