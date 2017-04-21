@@ -23,7 +23,7 @@ A guiding principle during development has been to separate the general from the
 
 Following the from above, all solutions are designed to be as generic as possible, even if used only once. The separation of code and configuration means that it should be fairly easy to adapt to another workflow or ontology, simply by replacing the configuration file or parameterize it, supporting other needs.
 
-The use interface is constructed with thee help of one from of a handful of _templates_. The most important being `workflow.html`, while the entry point to the application is via the `menu.html`template.  
+The user interface is constructed with the help of one from of a handful of _templates_. The most important being `workflow.html`, while the entry point to the application is via the `menu.html`template.  
 
 ### Ractive.js
 Catalinker uses [Ractive.js](http://www.ractivejs.org/) web framework, developed by the Guardian newspaper. Its main purpose is two-way binding between input fields and javascript object structures, suitable for rendering a complex user interface backed by an application state.
