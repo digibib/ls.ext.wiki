@@ -46,7 +46,7 @@ The outline of `main.js` is as follows:
 * Functions handling input values. Most important is `updateInputsForResource` which does all the heavy lifting when it comes to filling data into inputs from saved resources, external data as suggestions, resources to be compared with and paging of multi-valued compound input values.
 * Functions for converting configuration and ontology into input structure
 * Functions for handling patching and saving of new data 
-* Ractive decorators. These are used to handle different ui requirements, such as select2 style select components, sliding elements, accordion, input field ornamentation, special formatting, maintaining support panel positioning
+* Ractive decorators. These are used to handle different ui requirements, such as [Select2](https://select2.github.io/) style select components, sliding elements, accordion, input field ornamentation, special formatting, maintaining support panel positioning
 * The ractive instance, with 
   * Event handlers. These are called on any `on-click`, `on-enter` etc events from user interface markup.
   * Observers. These are called when particular values in the state models changes.
