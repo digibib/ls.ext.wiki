@@ -13,7 +13,7 @@ The node.js back end serves static files; html, javascript, images etc, in addit
 ### Browserify bundling
 All node mudules and the main javascript source files are bundled with browserify on demand. Therefore, there is noe build stage necessary other than npm install.
 ### Caching
-The node back end enforces aggressive caching, to minimize loading time.
+The back end enforces aggressive caching, to minimize loading time.
 ### Proxying service calls
 All actual data processing; HTTP POST, PATCH etc are forwarded to the services container. GETs are cached, but invalidated by POSTs and PATCHes to same resources. 
 ## Application structure
