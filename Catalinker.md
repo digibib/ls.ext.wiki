@@ -57,7 +57,7 @@ The `main.js` exposes some handy channels into the belly of Catalinker with whic
 * `document.main._`
 * `document.main.$`
 
-These are handy tools for debugging and development.
+These are handy tools for debugging and development since the application relies heavily on them.
      
 ### workflow_config.js
 The configuration file mainly consists of these groups:
