@@ -34,7 +34,7 @@ The core principle when editing RDF data with Catalinker is that "input" objects
 
 A number of variations of this theme are used for different types of inputs e.g.:
 * Select value from set of predefined values
-* Search for other resources, where the input's value is an uri, but a displayValue field of the input object holds the name or label of the referred resource
+* Search for other resources, where the input's value is an uri, but a `displayValue` field of the input object holds the name or label of the referred resource
 * Compound inputs; groups of any types of inputs that are saved as one
 * Inputs not saved as data, but used for looking up internal and external data.
 
