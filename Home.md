@@ -42,4 +42,4 @@ If the LS.ext where to be adopted by another library, some improvements would ne
 
 * The RDF resource base URI is hard-coded to `http://data.deichman.no/`. For resources to be dereferencable, this should be made configurable to a domain under the users control.
 * The ontology namespace is hard-coded to `http://data.deichman.no/ontology#`
-* etc
+* Some links to resources in catalinker are hardcoded to OPL domains.
