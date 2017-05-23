@@ -30,7 +30,7 @@ The user interface is fully translatable, and a check in our testing pipeline en
 
 #### Catalinker
  
-The interface defaults to Norwegian, but English can be triggered by amending `&language=eng` to the URL.
+The interface defaults to Norwegian, but English can be triggered by amending `&language=en` to the URL.
 
 #### Remaining TODOs
 
