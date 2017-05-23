@@ -34,7 +34,7 @@ The interface defaults to Norwegian, but English can be triggered by amending `&
 
 #### Remaining TODOs
 
-Some properties of resources are indexed with their Norwegian label (for example: the nationality of persons).
+* Some properties of resources are indexed with their Norwegian label (for example: the nationality of persons).
  
 ### De-deichmanification
 
