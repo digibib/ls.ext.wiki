@@ -37,3 +37,9 @@ The interface defaults to Norwegian, but English can be triggered by amending `&
 Some properties of resources are indexed with their Norwegian label (for example: the nationality of persons).
  
 ### De-deichmanification
+
+If the LS.ext where to be adopted by another library, some improvements would need to be made to make certain hard-coded values and usages configurable:
+
+* The RDF resource base URI is hard-coded to `http://data.deichman.no/`. For resources to be dereferencable, this should be made configurable to a domain under the users control.
+* The ontology namespace is hard-coded to `http://data.deichman.no/ontology#`
+* etc
