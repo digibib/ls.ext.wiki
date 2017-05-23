@@ -24,4 +24,11 @@ The system can be deployed in the same manner as how you provision on your devel
 
 ### Internationalization
 
+* **Patron-client**
+  The user interface is fully translatable. Checks in testing pipeline ensures that all strings are translated. We are supporting English and Norwegian. Adding a third language is trivial.
+
+* **Catalinker**
+ 
+* **Remaining TODOs**
+ 
 ### De-deichmanification
