@@ -2,8 +2,7 @@ Welcome to the ls.ext wiki!
 
 ## System overview and technical information
 
-<a>
-<img src="https://gist.githubusercontent.com/boutros/129bb26e0bca77540cdd67d628160bdc/raw/248c0124db4067da7289a385fd71b4f136abbe06/lsext_architecture.svg" width="100%"></a>
+[System overview](https://gist.githubusercontent.com/boutros/129bb26e0bca77540cdd67d628160bdc/raw/248c0124db4067da7289a385fd71b4f136abbe06/lsext_architecture.svg)
 
 * [[System components overview|System components overview]]
 * [[Ontology|Ontology]]
