@@ -24,15 +24,15 @@ The system can be deployed in the same manner as how you provision on your devel
 
 ### Internationalization
 
-* **Patron-client**
+#### Patron-client
 
 The user interface is fully translatable, and a check in our testing pipeline ensures that all strings are translated. We are maintaining English and Norwegian translations. Adding a third language is trivial.
 
-* **Catalinker**
+#### Catalinker
  
 The interface defaults to Norwegian, but English can be triggered by amending `&language=eng` the URL.
 
-* **Remaining TODOs**
+#### Remaining TODOs
 
 Some properties of resources are indexed with their Norwegian label (for example: the nationality of persons).
  
