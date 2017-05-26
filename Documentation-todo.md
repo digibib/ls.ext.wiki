@@ -1,7 +1,7 @@
 # Documentation TODO
 (ordered list)
 
-2. Update architecture overview
+1. Update architecture overview
 2. Swagger
 2. Documentation for ontology 
 2. Document REST interactions
