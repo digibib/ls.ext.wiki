@@ -15,7 +15,6 @@ The diagram shows the components of a default setup of the LS.ext system, and ho
 ## Development
 
 ### Quickstart
-For a simple local, development installation:
 
 1. Install the following pre-requisites: git, make, docker, docker-compose
 2. Clone the ls.ext repository ```git clone https://github.com/digibib/ls.ext.git```
