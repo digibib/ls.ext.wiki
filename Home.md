@@ -59,7 +59,7 @@ Restore with
       -v <networkname>_fuseki_data:/to \
       alpine ash -c "cd /to ; tar -xf /from/fusekidata.tar" 
 
-Replace <networkname> with the name of your docker-network.
+Replace `<networkname>` with the name of your docker-network.
 
 #### Others
 
