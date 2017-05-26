@@ -1,5 +1,3 @@
-# Backup & restore
-
 There are two databases that are vital for the systems integrity. They contain the "source of truth" for the state in the system: **MySQL** holds all the patrons, items and ciruclation data, and **Fuseki** is master for the knowledge graph representing the catalog and related metadata. Needless to say, backups of those should be performed regularly and stored in a safe place.
 
 All databases in the system use docker volumes to persist data.
