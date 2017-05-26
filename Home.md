@@ -44,22 +44,22 @@ At OPL we are running the backup against a read-only slave, as not to create add
 
 #### Fuseki
 
-Fuseki
-
 Backup with
 
     docker run --rm \
-    -v kohaprod_fuseki_data:/from \
-    -v $(pwd):/to \
-     alpine ash -c "cd /from ; tar -cf /to/fusekidata.tar ."
+      -v <networkname>_fuseki_data:/from \
+      -v $(pwd):/to \
+       alpine ash -c "cd /from ; tar -cf /to/fusekidata.tar ."
 
 Restore with
 
     docker stop fuseki
     docker run --rm \
-    -v $(pwd):/from \
-    -v dockercompose_fuseki_data:/to \
-    alpine ash -c "cd /to ; tar -xf /from/fusekidata.tar" 
+      -v $(pwd):/from \
+      -v <networkname>_fuseki_data:/to \
+      alpine ash -c "cd /to ; tar -xf /from/fusekidata.tar" 
+
+Replace <networkname> with the name of your docker-network.
 
 #### Others
 
