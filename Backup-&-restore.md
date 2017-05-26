@@ -37,7 +37,7 @@ Replace `<networkname>` with the name of your docker-network.
 
 ### Elasticsearch
 
-**Elasticsearch** is the search index and does not contain any data that cannot be restored, but performing a full reindex takes several hours (currently 4 for OPL), so you might consider taking backups. 
+Elasticsearch is the search index and does not contain any data that cannot be reconstructed from other sources, but performing a full reindex takes several hours, so you might consider taking backups. 
 
 Prepare backup area (only needed the first time):
 
