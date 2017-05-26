@@ -26,8 +26,8 @@ We at OPL use `docker-compose` both for provisioning our development machines as
 
 ## Operations
 
-[[Supervision & metrics|Supervision & metrics]]
-[[Backup & restore|Backup & restore]]
+* [[Supervision & metrics|Supervision & metrics]]
+* [[Backup & restore|Backup & restore]]
 
 ## Customizations
 
