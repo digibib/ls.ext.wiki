@@ -14,6 +14,10 @@ Normally, we take backups by simply copying the datavolume, but in the case of M
 
 At OPL we are running the backup against a read-only slave, as not to create additional burden on the master DB.
 
+Restore by piping the dump into MySQL:
+
+    docker exec -i koha_mysql-c 'mysql -uroot -p$MYSQL_PASSWORD $MYSQL_DATABASE' < /data/dumps/2017-03-14/koha_mysqldump_full.sql
+
 ## Fuseki
 
 Backup with
