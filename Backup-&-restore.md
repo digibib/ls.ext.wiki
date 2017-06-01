@@ -16,7 +16,7 @@ At OPL we are running the backup against a read-only slave, as not to create add
 
 Restore by piping the dump into MySQL:
 
-    docker exec -i koha_mysql-c 'mysql -uroot -p$MYSQL_PASSWORD $MYSQL_DATABASE' < /data/dumps/2017-03-14/koha_mysqldump_full.sql
+    docker exec -i koha_mysql -c 'mysql -uroot -p$MYSQL_PASSWORD $MYSQL_DATABASE' < /data/dumps/2017-03-14/koha_mysqldump_full.sql
 
 ## Fuseki
 
